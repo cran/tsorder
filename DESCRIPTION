@@ -1,0 +1,63 @@
+Package: tsorder
+Title: Order Selection for Time Series Models
+Version: 0.1.0
+Authors@R: c(
+    person("André", "Leite", , "leite@castlab.org", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-4718-9766")),
+    person("Raydonal", "Ospina", , "raydonal@castlab.org", role = "aut",
+           comment = c(ORCID = "0000-0002-9884-9090")),
+    person("Cristiano", "Ferraz", , "cferraz@castlab.org", role = "aut",
+           comment = c(ORCID = "0000-0002-6838-6734")),
+    person("Hugo", "Vasconcelos", , "hugo.vasconcelos@ufpe.br", role = "aut",
+           comment = c(ORCID = "0000-0001-6249-0920")),
+    person("Diogo", "Bezerra", , "diogo.bezerra@ufpe.br", role = "aut",
+           comment = c(ORCID = "0000-0002-1216-8674")),
+    person("Paulo Renato", "Alves Firmino", , "paulo.firmino@ufca.edu.br", role = "aut",
+           comment = c(ORCID = "0000-0002-3308-2650"))
+  )
+Description: Order selection for time series models: classical information
+    criteria (Akaike's information criterion (AIC) and its small-sample
+    correction (AICc), the Bayesian information criterion (BIC), the
+    Hannan-Quinn criterion (HQ), Akaike's final prediction error (FPE),
+    Parzen's criterion autoregressive transfer function (CAT) and Rissanen's
+    minimum description length (MDL), over Yule-Walker, Burg or conditional
+    least-squares fits) side by side with the threshold ("clip") estimators
+    of Fine and Hwang (1979) <doi:10.1109/TAC.1979.1102041> built on
+    studentized statistics (the partial autocorrelation function (PACF), the
+    autocorrelation function (ACF) with Bartlett's standard errors, the
+    inverse PACF, the Jirak (2012) <doi:10.1214/11-AOS963> band, a robust
+    PACF), plus McMillan-degree estimators (Bauer's (2001)
+    <doi:10.1016/S0005-1098(01)00118-2> singular value criterion (SVC) on
+    past-future canonical correlations, Hankel singular-value thresholding,
+    a sequential rank test), autoregressive moving-average (ARMA)
+    identification (extended sample autocorrelation function,
+    Hannan-Rissanen), and the order of integration by sequential unit-root
+    testing. All statistics run in a dependency-free Rust core.
+License: MIT + file LICENSE
+URL: https://castlaboratory.github.io/tsorder/r/,
+        https://github.com/castlaboratory/tsorder
+BugReports: https://github.com/castlaboratory/tsorder/issues
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 4.2)
+Imports: cli (>= 3.6.0), generics, ggplot2 (>= 3.5.0), rlang (>=
+        1.1.0), tibble (>= 3.2.0)
+Suggests: distributional, fabletools, forecast, knitr, rmarkdown,
+        jsonlite, robustbase, testthat (>= 3.0.0), TSA, tsibble
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+SystemRequirements: Cargo (Rust's package manager), rustc (>= 1.81)
+Config/rextendr/version: 0.5.0
+Config/roxygen2/version: 8.0.0
+NeedsCompilation: yes
+Packaged: 2026-11-09 10:58:13 UTC; leite
+Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),
+  Raydonal Ospina [aut] (ORCID: <https://orcid.org/0000-0002-9884-9090>),
+  Cristiano Ferraz [aut] (ORCID: <https://orcid.org/0000-0002-6838-6734>),
+  Hugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),
+  Diogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),
+  Paulo Renato Alves Firmino [aut] (ORCID:
+    <https://orcid.org/0000-0002-3308-2650>)
+Maintainer: André Leite <leite@castlab.org>
+Repository: CRAN
+Date/Publication: 2026-12-14 09:20:02 UTC
