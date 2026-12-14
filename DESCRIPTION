@@ -1,6 +1,6 @@
 Package: tsorder
 Title: Order Selection for Time Series Models
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("André", "Leite", , "leite@castlab.org", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-4718-9766")),
@@ -50,7 +50,7 @@ SystemRequirements: Cargo (Rust's package manager), rustc (>= 1.81)
 Config/rextendr/version: 0.5.0
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-11-09 10:58:13 UTC; leite
+Packaged: 2026-12-14 11:10:58 UTC; leite
 Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),
   Raydonal Ospina [aut] (ORCID: <https://orcid.org/0000-0002-9884-9090>),
   Cristiano Ferraz [aut] (ORCID: <https://orcid.org/0000-0002-6838-6734>),
@@ -60,4 +60,4 @@ Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>)
     <https://orcid.org/0000-0002-3308-2650>)
 Maintainer: André Leite <leite@castlab.org>
 Repository: CRAN
-Date/Publication: 2026-12-14 09:20:02 UTC
+Date/Publication: 2026-12-14 14:40:30 UTC

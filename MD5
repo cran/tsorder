@@ -1,7 +1,7 @@
-525689a8793bdb57fc6e99452e3f7711 *DESCRIPTION
+3d18f267407e0bee18d8806206f88297 *DESCRIPTION
 540003e3c47ee163854ae121d3dd044a *LICENSE
 19caa27cd6b5d1ce7b60fef31758fff6 *NAMESPACE
-d3ab3a901fd03f62939d3c187b57b755 *NEWS.md
+e2cc8ecfdf185465679e6ddc9bedecef *NEWS.md
 d84a2bf88a41a703051b4452cd749eb1 *R/extendr-wrappers.R
 740b64406c149d5a647b4c53b4da268d *R/fable.R
 ad1802fdc7557f986830ac6fba43258e *R/fit_arima.R
@@ -17,7 +17,7 @@ cb610d41cfad08d4e102bc1a3fe87a57 *configure
 1e6006521754e3a739cf9e515c11a90f *configure.win
 c28aba61fb5fcd219a1689442dc6c0ab *inst/doc/comparisons.R
 012cf5dad82c493f1cf5697b654811e1 *inst/doc/comparisons.Rmd
-e96ed0340f2ca3d1bb92e83cb68676c3 *inst/doc/comparisons.html
+db9413068935dfcb25f2e4810df44d9a *inst/doc/comparisons.html
 bb29f46b2081ef9ce7ee74e122b8b578 *inst/doc/tsorder.R
 c352a035c850020f0ddaa84120371693 *inst/doc/tsorder.Rmd
 55b69517c2ec3fa0acbee4ff721c3d5c *inst/doc/tsorder.html
@@ -44,8 +44,8 @@ f0ba21610627b80a8152f2ffd778e402 *man/reexports.Rd
 cb9ca2e3fe4be1c1b96793374691a1c6 *man/svc_order.Rd
 5e0faa36af84f1e7228ac08b94378110 *man/tidy.tsorder_fit.Rd
 79d59821c9cf1ce1c3b99aa8c14f6d9c *man/tsorder-package.Rd
-cb2eb54f4066f53b51f97b2cfba22948 *src/Makevars.in
-24be222bc7a038e6e9d9bffa0f2b7b4e *src/Makevars.win.in
+86f68863dcae2e91fdfc5b8318b14f96 *src/Makevars.in
+f5edf5667660bb173f9a081e661cc78a *src/Makevars.win.in
 f07903d75eb0ae557b8a5c9c7d47ad53 *src/entrypoint.c
 71c50c4aec7d73352ad2493e5a55ac7b *src/rust/Cargo.lock
 510446c3fff42f80a275f8cdb1f8e69b *src/rust/Cargo.toml
@@ -60,7 +60,7 @@ bcfa9c93d59236006ebab0b7be530959 *src/rust/tsorder-core/src/criteria.rs
 6cab19f0492abef1b9f6210d774df9aa *src/rust/tsorder-core/src/eacf.rs
 980b92137a92acbda7c8cee66d20680f *src/rust/tsorder-core/src/hankel.rs
 b27a1157852cadbc4b4314bdb01e6d59 *src/rust/tsorder-core/src/integration.rs
-68e256d126e8b595431672e6bc0b6721 *src/rust/tsorder-core/src/levinson.rs
+d2c1641966bd05c8e02aaaf386ab30f0 *src/rust/tsorder-core/src/levinson.rs
 1126b6cec5656825c03ff8a59de66240 *src/rust/tsorder-core/src/lib.rs
 694f5fc382fc201e15c53fc411328f7c *src/rust/tsorder-core/src/linalg.rs
 7b90999ee4ff7b463f0eb42f374b8677 *src/rust/tsorder-core/src/robust.rs
@@ -77,7 +77,7 @@ b613700c8ec7e1e382a1c9f46ff12994 *tests/testthat.R
 c1711e3676e1ad9ad5e0f16dae719261 *tests/testthat/test-fit_arima.R
 c38daabb57433e433173bb596870c3f0 *tests/testthat/test-golden.R
 8769a8cdec295f22f1944b638fc1ac6d *tests/testthat/test-selectors.R
-c12f29979163c656f55be4c83943594c *tools/config.R
+067af551e0fc5b573ca4a1356b8bf74c *tools/config.R
 064e5e4e065fe2601c288550d112309d *tools/msrv.R
 a7b267c8b7baef15c6dd585ed70f3123 *tools/sync-core.sh
 012cf5dad82c493f1cf5697b654811e1 *vignettes/comparisons.Rmd
